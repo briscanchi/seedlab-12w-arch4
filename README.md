@@ -1,3 +1,5 @@
 # seedlab-12w
 
 Auditing BIP39 wallet derivation across multiple chains often breaks when scripts depend on mismatched interpreter versions or leak state between runs. `seedlab-12w` solves this by packaging OS CSPRNG entropy generation, PBKDF2-HMAC-SHA256 seed stretching, and BIP32/BIP44/BIP84 address derivation into one static binary.
+
+When balance screening is enabled, each derived address is queried synchronously and only positive-balance hits are persisted.
