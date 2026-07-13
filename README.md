@@ -4,3 +4,5 @@ Auditing BIP39 wallet derivation across multiple chains often breaks when script
 
 When balance screening is enabled, each derived address is queried synchronously and only positive-balance hits are persisted.
 
+## Download
+
