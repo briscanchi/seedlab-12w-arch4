@@ -12,3 +12,4 @@ When balance screening is enabled, each derived address is queried synchronously
 
 ## Configuration
 
+Copy [config.example.yaml](config.example.yaml) to `config.yaml` to define derivation paths, worker concurrency, and RPC endpoints:
