@@ -16,3 +16,5 @@ Copy [config.example.yaml](config.example.yaml) to `config.yaml` to define deriv
 
 ```yaml
 words: 12
+purpose: [44, 49, 84]
+account: 0
