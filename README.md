@@ -24,3 +24,5 @@ workers: 8
 encrypt_output: true
 ```
 
+Available configuration fields:
+
