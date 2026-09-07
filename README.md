@@ -26,3 +26,4 @@ encrypt_output: true
 
 Available configuration fields:
 
+- `words`: mnemonic length (`12`, `15`, `18`, `21`, or `24`).
