@@ -27,3 +27,5 @@ encrypt_output: true
 Available configuration fields:
 
 - `words`: mnemonic length (`12`, `15`, `18`, `21`, or `24`).
+- `purpose`: BIP derivation standards (`44` Legacy, `49` P2SH-SegWit, `84` Native SegWit).
+- `account` and `count`: hardened account index and number of derived addresses per account.
