@@ -30,3 +30,5 @@ Available configuration fields:
 - `purpose`: BIP derivation standards (`44` Legacy, `49` P2SH-SegWit, `84` Native SegWit).
 - `account` and `count`: hardened account index and number of derived addresses per account.
 - `probe`: enable concurrent on-chain balance screening across Bitcoin, Ethereum, Litecoin, Dogecoin, and BSC.
+- `encrypt_output`: protect `found_wallets.txt` using AES-256-GCM with an Argon2id passphrase.
+
