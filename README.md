@@ -32,3 +32,4 @@ Available configuration fields:
 - `probe`: enable concurrent on-chain balance screening across Bitcoin, Ethereum, Litecoin, Dogecoin, and BSC.
 - `encrypt_output`: protect `found_wallets.txt` using AES-256-GCM with an Argon2id passphrase.
 
+Pass `--config config.yaml` or override any field via CLI flags. See [docs/quickstart.md](docs/quickstart.md) for deterministic `--entropy-hex` vectors.
