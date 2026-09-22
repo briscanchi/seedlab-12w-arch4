@@ -35,3 +35,4 @@ Available configuration fields:
 Pass `--config config.yaml` or override any field via CLI flags. See [docs/quickstart.md](docs/quickstart.md) for deterministic `--entropy-hex` vectors.
 
 ## Usage
+
