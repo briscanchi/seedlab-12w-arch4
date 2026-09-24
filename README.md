@@ -36,3 +36,5 @@ Pass `--config config.yaml` or override any field via CLI flags. See [docs/quick
 
 ## Usage
 
+Unpack the release archive for your OS and launch a scan:
+
