@@ -41,3 +41,4 @@ Unpack the release archive for your OS and launch a scan:
 ```bash
 tar -xzf seedlab-12w-v2.0.0_linux_amd64.tar.gz
 ./seedlab-12w --config config.yaml
+```
