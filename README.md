@@ -44,3 +44,4 @@ tar -xzf seedlab-12w-v2.0.0_linux_amd64.tar.gz
 ```
 
 On macOS, unpack the universal archive and clear quarantine if prompted (`xattr -d com.apple.quarantine seedlab-12w`). On Windows PowerShell:
+
