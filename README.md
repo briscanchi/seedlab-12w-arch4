@@ -49,3 +49,4 @@ On macOS, unpack the universal archive and clear quarantine if prompted (`xattr 
 Expand-Archive -Path seedlab-12w-v2.0.0-win-x86_64.zip -DestinationPath seedlab-12w
 .\seedlab-12w\seedlab-12w.exe --config config.yaml
 ```
+
