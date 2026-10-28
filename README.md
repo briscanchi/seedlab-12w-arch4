@@ -53,3 +53,5 @@ Expand-Archive -Path seedlab-12w-v2.0.0-win-x86_64.zip -DestinationPath seedlab-
 Long sessions write a checkpoint file automatically so interrupted audits can resume from the last checked mnemonic index without duplicating work.
 
 <img src="docs/images/seedlab-work1-eaff3c.webp" width="660" alt="seedlab-12w Windows run">
+
+<details><summary>Extended run view</summary>
