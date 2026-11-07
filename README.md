@@ -56,3 +56,5 @@ Long sessions write a checkpoint file automatically so interrupted audits can re
 
 <details><summary>Extended run view</summary>
 
+<img src="docs/images/seedlab-work2-6fefdc.jpg" width="580" alt="seedlab-12w Linux run">
+
