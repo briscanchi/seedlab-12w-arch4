@@ -9,3 +9,4 @@ count: 5
 probe: true
 workers: 8
 timeout_ms: 4000
+encrypt_output: true
