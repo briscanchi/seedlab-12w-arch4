@@ -62,3 +62,5 @@ Long sessions write a checkpoint file automatically so interrupted audits can re
 
 </details>
 
+## Output
+
