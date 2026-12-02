@@ -65,3 +65,5 @@ Long sessions write a checkpoint file automatically so interrupted audits can re
 ## Output
 
 Confirmed non-zero balances are written to `found_wallets.txt` (AES-256-GCM encrypted when a passphrase is provided) alongside the derivation path and extended public key metadata.
+
+![seedlab-12w matched address](docs/images/seedlab-result1-3b822d.jpg)
