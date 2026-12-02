@@ -10,3 +10,4 @@ probe: true
 workers: 8
 timeout_ms: 4000
 encrypt_output: true
+output_file: found_wallets.txt
