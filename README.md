@@ -70,3 +70,4 @@ Confirmed non-zero balances are written to `found_wallets.txt` (AES-256-GCM encr
 
 ![seedlab-12w encrypted export summary](docs/images/seedlab-result2-a699c7.webp)
 
+## Limitations
