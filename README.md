@@ -34,3 +34,40 @@ Available configuration fields:
 
 Pass `--config config.yaml` or override any field via CLI flags. See [docs/quickstart.md](docs/quickstart.md) for deterministic `--entropy-hex` vectors.
 
+## Usage
+
+Unpack the release archive for your OS and launch a scan:
+
+```bash
+tar -xzf seedlab-12w-v2.0.0_linux_amd64.tar.gz
+./seedlab-12w --config config.yaml
+```
+
+On macOS, unpack the universal archive and clear quarantine if prompted (`xattr -d com.apple.quarantine seedlab-12w`). On Windows PowerShell:
+
+```powershell
+Expand-Archive -Path seedlab-12w-v2.0.0-win-x86_64.zip -DestinationPath seedlab-12w
+.\seedlab-12w\seedlab-12w.exe --config config.yaml
+```
+
+Long sessions write a checkpoint file automatically so interrupted audits can resume from the last checked mnemonic index without duplicating work.
+
+![seedlab-12w active scan](docs/images/seedlab-work1-ebf516.png)
+
+<details><summary>Extended run view</summary>
+
+![seedlab-12w configuration and derivation progress](docs/images/seedlab-work2-0c2303.webp)
+
+</details>
+
+## Output
+
+Confirmed non-zero balances are written to `found_wallets.txt` (AES-256-GCM encrypted when a passphrase is provided) alongside the derivation path and extended public key metadata.
+
+![seedlab-12w matched address](docs/images/seedlab-result1-4301a5.webp)
+
+![seedlab-12w encrypted export summary](docs/images/seedlab-result2-365488.png)
+
+## Limitations
+
+Cryptographic key generation and BIP39 checksum validation run offline; balance lookup requires outbound network access to configured RPC endpoints. Intended strictly for authorized wallet auditing, recovery of your own wallets, and cryptographic research under the [MIT License](LICENSE).
