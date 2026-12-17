@@ -71,3 +71,5 @@ Confirmed non-zero balances are written to `found_wallets.txt` (AES-256-GCM encr
 ![seedlab-12w encrypted export summary](docs/images/seedlab-result2-a699c7.webp)
 
 ## Limitations
+
+Cryptographic key generation and BIP39 checksum validation run offline; balance lookup requires outbound network access to configured RPC endpoints. Intended strictly for authorized wallet auditing, recovery of your own wallets, and cryptographic research under the [MIT License](LICENSE).
